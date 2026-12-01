@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>文化·成都 | 蜀韵成都</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== 页头导航 ===== -->
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="logo" href="index.html"><span class="seal">蜀</span>蜀韵<small>·成都</small></a>
+      <button class="burger" id="burger" aria-label="菜单">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">首页</a>
+        <a href="food.html">美食</a>
+        <a href="sights.html">景点</a>
+        <a href="culture.html" class="active">文化</a>
+        <a href="travel.html">攻略</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">蜀地文脉</h2>
+        <p class="section-sub">点击面板，展开了解成都的非遗与古蜀文明</p>
+
+        <!-- 手风琴折叠面板（details / summary） -->
+        <div class="accordion">
+          <details class="acc-item" open>
+            <summary>川剧变脸</summary>
+            <div class="acc-body">
+              <img src="images/opera.jpg" alt="川剧变脸" loading="lazy">
+              <p>川剧变脸是国家级非物质文化遗产。折扇一掩、手腕一翻，脸谱瞬息之间变换红黄蓝绿，台下掌声与惊叹同时响起。</p>
+              <p>变脸手法分为抹脸、吹脸、扯脸等，配合唱念做打与锣鼓节奏，在霓虹戏台与千年戏韵之间，呈现出独属于蜀地的舞台传奇。</p>
+            </div>
+          </details>
+
+          <details class="acc-item">
+            <summary>盖碗茶·茶馆</summary>
+            <div class="acc-body">
+              <img src="images/tea.jpg" alt="盖碗茶茶馆" loading="lazy">
+              <p>成都人的社交从一碗盖碗茶开始。揭盖刮沫、续水闲聊，龙门阵能摆到午后，茶馆里藏着这座城市最悠闲的性格。</p>
+              <p>竹椅木桌、茉莉花茶，采耳师傅穿行其间，一碗茶的时间，便是成都慢生活的缩影。</p>
+            </div>
+          </details>
+
+          <details class="acc-item">
+            <summary>蜀绣·丝线丹青</summary>
+            <div class="acc-body">
+              <img src="images/embroidery.jpg" alt="蜀绣" loading="lazy">
+              <p>蜀绣与苏绣、湘绣、粤绣并称中国四大名绣，是国家级非物质文化遗产。一针一线绣出芙蓉锦鲤，针法细腻灵动、形神兼备。</p>
+              <p>丝线在绸缎间游走，花鸟虫鱼跃然其上，既是精巧的手工艺品，也是蜀地女子传家的技艺。</p>
+            </div>
+          </details>
+
+          <details class="acc-item">
+            <summary>金沙遗址·古蜀</summary>
+            <div class="acc-body">
+              <img src="images/jinli.jpg" alt="金沙遗址" loading="lazy">
+              <p>金沙遗址是古蜀文明的重要遗存，出土的太阳神鸟金饰轻盈灵动，成为中国文化遗产的标志。</p>
+              <p>三千年前的青铜、金器与玉器，勾勒出成都平原早期王国的面貌，也印证着天府之国源远流长的历史脉络。</p>
+            </div>
+          </details>
+        </div>
+
+        <!-- 音频播放区：源 media/chuanju.mp3，居中显示 -->
+        <div class="audio-box">
+          <audio controls preload="none">
+            <source src="media/chuanju.mp3" type="audio/mpeg">
+            您的浏览器不支持音频播放。
+          </audio>
+          <p class="audio-note">🎶 川剧·高腔选段</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-logo">蜀韵·成都</div>
+    <p>天府之国 · 文旅宣传演示页面 | 文脉悠长</p>
+  </footer>
+
+  <button id="toTop" aria-label="回到顶部">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

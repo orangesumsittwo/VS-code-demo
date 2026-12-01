@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>爱宠知识</title>
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        background-color: #f0f0f0;
+        font-family: "Microsoft YaHei", sans-serif;
+    }
+
+    .outer-box {
+        width: 370px;
+        height: 550px;
+        border-radius: 15px;
+        /* 在此插入你的背景图，确保你的图是小块无缝波点图 */
+        background-image: url("bg.gif");
+        background-repeat: repeat;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        padding: 20px 10px;
+        position: relative;
+    }
+
+    .outer-box h2 {
+        font-size: 22px;
+        color: #fff;
+        margin-bottom: 12px;
+        padding-left: 12px;
+        border-left: 6px solid #bbeb2c;
+        line-height: 1.2;
+        letter-spacing: 1px;
+    }
+
+    .inner-box {
+        width: 350px;
+        height: 460px;
+        background-color: #fff;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        padding: 5px 15px;
+        margin: 0 auto;
+    }
+
+    .inner-box ul { list-style: none; }
+
+    .inner-box li {
+        height: 48px;
+        line-height: 48px;
+        border-bottom: 1px dashed #ccc;
+        padding-left: 28px;
+        position: relative;
+        overflow: hidden;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+    }
+
+    .inner-box li::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 16px;
+        height: 16px;
+        /* 在此插入你的小爪印图 */
+        background-image: url("tb.gif");
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+    .inner-box li a {
+        color: #333;
+        text-decoration: none;
+        font-size: 18px;
+        transition: all 0.2s;
+    }
+
+    .inner-box li a:hover {
+        font-weight: bold;
+        color: #739311;
+        text-shadow: 1px 1px 2px #bbeb2c;
+    }
+</style>
+</head>
+<body>
+    <div class="outer-box">
+        <h2>爱宠知识</h2>
+        <div class="inner-box">
+            <ul>
+                <li><a href="#">养狗比养猫对健康更有利</a></li>
+                <li><a href="#">日本正宗柴犬亮相，你怎么看柴犬？</a></li>
+                <li><a href="#">狗狗歌曲《新年旺旺》</a></li>
+                <li><a href="#">带宠兜风，开车带宠需要注意什么？</a></li>
+                <li><a href="#">【爆笑】这狗狗太不给力了！</a></li>
+                <li><a href="#">狗狗与男童相同着装拍有爱造型照</a></li>
+                <li><a href="#">狗狗各个阶段健康大事件</a></li>
+                <li><a href="#">调皮宠物狗陷在沙发里的搞笑瞬间</a></li>
+                <li><a href="#">为什么每次大小便后，会用脚踢土？</a></li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

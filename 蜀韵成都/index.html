@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>蜀韵·成都 | 天府之国 文旅首页</title>
+  <!-- 引入全局样式表 -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== 页头：固定导航栏（Logo 左，导航右） ===== -->
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="logo" href="index.html"><span class="seal">蜀</span>蜀韵<small>·成都</small></a>
+      <button class="burger" id="burger" aria-label="菜单">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="active">首页</a>
+        <a href="food.html">美食</a>
+        <a href="sights.html">景点</a>
+        <a href="culture.html">文化</a>
+        <a href="travel.html">攻略</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== 全屏 Banner 轮播（至少三张） ===== -->
+    <section class="banner">
+      <div class="slides">
+        <div class="slide active" style="background-image:url('images/taikoo.jpg')">
+          <div class="slide-text">
+            <h1>蜀韵·成都</h1>
+            <p>天府之国 · 一座来了就不想走的城市</p>
+          </div>
+        </div>
+        <div class="slide" style="background-image:url('images/panda.jpg')">
+          <div class="slide-text">
+            <h1>熊猫故里</h1>
+            <p>竹林深处 圆滚滚的治愈时光</p>
+          </div>
+        </div>
+        <div class="slide" style="background-image:url('images/jinli.jpg')">
+          <div class="slide-text">
+            <h1>烟火锦里</h1>
+            <p>红灯笼下 品味千年蜀地烟火</p>
+          </div>
+        </div>
+      </div>
+      <!-- 轮播左右箭头与指示器 -->
+      <button class="banner-arrow prev" aria-label="上一张">‹</button>
+      <button class="banner-arrow next" aria-label="下一张">›</button>
+      <div class="banner-dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+    </section>
+
+    <!-- ===== 宣传视频 + 城市介绍 ===== -->
+    <section class="intro-section">
+      <div class="container">
+        <h2 class="section-title">认识成都</h2>
+        <p class="section-sub">一座山水与烟火共生的历史文化名城</p>
+
+        <!-- 视频播放区：源 media/cd1.mp4，封面 images/Welcome to Chengdu.jpg -->
+        <div class="media-wrapper">
+          <video controls preload="poster" poster="images/Welcome to Chengdu.jpg">
+            <source src="media/cd1.mp4" type="video/mp4">
+            您的浏览器不支持视频播放。
+          </video>
+        </div>
+
+        <!-- 约 300 字城市介绍 -->
+        <div class="intro-text">
+          <p>成都，别称蓉城、锦城，地处四川盆地西部、岷江中游，是国务院首批公布的国家历史文化名城，也是古蜀文明的重要发祥地。两千多年来，城址未迁、城名未改，都江堰水利工程滋养出“水旱从人、不知饥馑”的天府之国，让这座城市始终浸润着从容安逸的生活气息。</p>
+          <p>这里有憨态可掬的大熊猫，在竹林间打滚嬉闹；有宽窄巷子的青砖灰瓦，盖碗茶里泡着慢悠悠的午后；有锦里古街的连片红灯笼，夜色中重现三国锦城的繁华。春熙路与太古里交织出现代都市的霓虹，武侯祠、杜甫草堂留存着穿越千年的诗文风骨，川剧变脸、蜀绣技艺则在市井街巷间代代相传。</p>
+          <p>成都的味道，是红油锅翻滚的麻辣鲜香，也是担担面、龙抄手、三大炮的街头烟火。巴山蜀水赋予它灵秀，悠闲茶馆养成它豁达。无论你是来看山水、寻文脉，还是只为一口热辣、一段慢时光，成都都以包容温热的姿态，等待你走进它的蜀韵长卷。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 特色图片展示区：三张成都特色图（熊猫 / 火锅 / 锦里） ===== -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">成都印象</h2>
+        <p class="section-sub">三张图片，读懂成都的可爱、热辣与古韵</p>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="img-box"><img src="images/panda.jpg" alt="大熊猫" loading="lazy"></div>
+            <div class="feature-body">
+              <h3>大熊猫故里</h3>
+              <p>竹林环抱的熊猫基地，圆滚滚的国宝啃竹打滚，是成都最治愈的城市名片。</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <div class="img-box"><img src="images/hotpot.jpg" alt="成都火锅" loading="lazy"></div>
+            <div class="feature-body">
+              <h3>麻辣火锅</h3>
+              <p>红油翻滚的九宫格火锅，毛肚黄喉七上八下，一锅沸腾的都是成都烟火气。</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <div class="img-box"><img src="images/jinli.jpg" alt="锦里古街" loading="lazy"></div>
+            <div class="feature-body">
+              <h3>锦里古街</h3>
+              <p>灯笼如昼的民俗老街，小摊、戏台与小吃相连，夜色里尽显蜀地古韵。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== 页脚 ===== -->
+  <footer class="site-footer">
+    <div class="footer-logo">蜀韵·成都</div>
+    <p>天府之国 · 文旅宣传演示页面 | 蜀地山水 烟火成都</p>
+  </footer>
+
+  <!-- 回到顶部按钮 -->
+  <button id="toTop" aria-label="回到顶部">↑</button>
+
+  <!-- 引入公共脚本 -->
+  <script src="js/main.js"></script>
+</body>
+</html>

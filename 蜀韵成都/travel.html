@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>攻略·成都 | 蜀韵成都</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== 页头导航 ===== -->
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="logo" href="index.html"><span class="seal">蜀</span>蜀韵<small>·成都</small></a>
+      <button class="burger" id="burger" aria-label="菜单">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">首页</a>
+        <a href="food.html">美食</a>
+        <a href="sights.html">景点</a>
+        <a href="culture.html">文化</a>
+        <a href="travel.html" class="active">攻略</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">出行攻略</h2>
+        <p class="section-sub">市内交通方式对比与旅游咨询</p>
+
+        <!-- 交通方式对比表格（语义化 thead / tbody） -->
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>交通方式</th>
+                <th>耗时</th>
+                <th>费用</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>地铁</td>
+                <td>覆盖全城</td>
+                <td>¥3-12</td>
+              </tr>
+              <tr>
+                <td>出租车</td>
+                <td>视距离</td>
+                <td>¥15-60</td>
+              </tr>
+              <tr>
+                <td>景区直通车</td>
+                <td>1-1.5h</td>
+                <td>¥25-35</td>
+              </tr>
+              <tr>
+                <td>共享单车</td>
+                <td>3km 内</td>
+                <td>¥1.5/30min</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- 旅游咨询表单：POST 提交，action 为 '#' -->
+        <div class="contact-form">
+          <h3 style="color:var(--red);margin-bottom:20px">旅游咨询预约</h3>
+          <form action="#" method="post">
+            <div class="form-row">
+              <label for="name">姓名</label>
+              <input type="text" id="name" name="name" placeholder="请输入您的姓名" required>
+            </div>
+            <div class="form-row">
+              <label for="phone">手机</label>
+              <input type="tel" id="phone" name="phone" placeholder="请输入手机号码" pattern="[0-9]{11}" required>
+            </div>
+            <div class="form-row">
+              <label for="date">出发日期</label>
+              <input type="date" id="date" name="date" required>
+            </div>
+            <div class="form-row">
+              <label for="people">同行人数</label>
+              <input type="number" id="people" name="people" min="1" value="1" required>
+            </div>
+            <div class="form-row">
+              <label for="remark">备注需求</label>
+              <textarea id="remark" name="remark" rows="3" placeholder="行程偏好、景点需求等（选填）"></textarea>
+            </div>
+            <button type="submit" class="btn-submit">提交咨询</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-logo">蜀韵·成都</div>
+    <p>天府之国 · 文旅宣传演示页面 | 出行无忧</p>
+  </footer>
+
+  <button id="toTop" aria-label="回到顶部">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>
